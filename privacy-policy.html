@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - SIRAAT</title>
+    <meta name="description" content="Privacy Policy for SIRAAT - Your Islamic Prayer Companion. Learn how we protect and handle your personal data.">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="icon" type="image/png" href="app-reference/Logo.png">
+    <style>
+        .legal-page {
+            padding: 120px 0 80px;
+            background: var(--white);
+            min-height: 100vh;
+        }
+        .legal-container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        .legal-header {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+        .legal-title {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: var(--primary-green);
+            margin-bottom: 1rem;
+        }
+        .legal-subtitle {
+            color: var(--text-light);
+            font-size: 1.1rem;
+        }
+        .legal-content {
+            line-height: 1.8;
+            color: var(--text-dark);
+        }
+        /* Enlarge embedded policy window */
+        #pp-frame {
+            min-height: 1200px; /* ensures a large reading window before auto-resize kicks in */
+        }
+
+        @media (max-width: 1024px) {
+            #pp-frame { min-height: 900px; }
+        }
+        @media (max-width: 768px) {
+            #pp-frame { min-height: 700px; }
+        }
+
+        .legal-content h2 {
+            font-size: 1.5rem;
+            font-weight: 600;
+            color: var(--primary-green);
+            margin: 2rem 0 1rem;
+        }
+        .legal-content h3 {
+            font-size: 1.2rem;
+            font-weight: 600;
+            color: var(--primary-green);
+            margin: 1.5rem 0 0.5rem;
+        }
+        .legal-content p {
+            margin-bottom: 1rem;
+        }
+        .legal-content ul {
+            margin: 1rem 0;
+            padding-left: 2rem;
+        }
+        .legal-content li {
+            margin-bottom: 0.5rem;
+        }
+        .back-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            color: var(--primary-green);
+            text-decoration: none;
+            font-weight: 500;
+            margin-bottom: 2rem;
+            transition: color 0.3s ease;
+        }
+        .back-link:hover {
+            color: var(--dark-green);
+        }
+        /* Make Contact section smaller */
+        .contact-info {
+            background: var(--light-green);
+            padding: 1rem 1.25rem;
+            border-radius: 10px;
+            margin: 1.25rem 0;
+        }
+        .contact-info h2 {
+            font-size: 1.1rem;
+            margin-bottom: 0.5rem;
+        }
+        .contact-info p,
+        .contact-info li,
+        .contact-info ul {
+            font-size: 0.9rem;
+            line-height: 1.5;
+        }
+        .last-updated {
+            font-style: italic;
+            color: var(--text-light);
+            margin-bottom: 2rem;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <img src="app-reference/Logo.png" alt="SIRAAT Logo" class="logo-img">
+                <span>SIRAAT</span>
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="index.html#features" class="nav-link">Features</a>
+                <a href="index.html#screenshots" class="nav-link">Screenshots</a>
+                <a href="index.html#download" class="nav-link">Download</a>
+                <a href="index.html#contact" class="nav-link">Contact</a>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Privacy Policy Content -->
+    <section class="legal-page">
+        <div class="legal-container">
+            <a href="index.html" class="back-link">
+                <i class="fas fa-arrow-left"></i>
+                Back to Home
+            </a>
+            
+            <div class="legal-header">
+                <h1 class="legal-title">Privacy Policy</h1>
+                <p class="legal-subtitle">How we protect and handle your personal information</p>
+                <p class="last-updated">Last updated: October 06, 2025</p>
+            </div>
+
+            <div class="legal-content">
+                <iframe id="pp-frame" src="app-reference/priv-pol.html" style="width: 100%; border: none;" title="Privacy Policy"></iframe>
+                <script>
+                    (function resizePP() {
+                        var frame = document.getElementById('pp-frame');
+                        if (!frame) return;
+                        var setHeight = function() {
+                            try {
+                                var doc = frame.contentDocument || frame.contentWindow.document;
+                                if (doc && doc.body) {
+                                    frame.style.height = doc.body.scrollHeight + 'px';
+                                }
+                            } catch (e) {}
+                        };
+                        frame.addEventListener('load', setHeight);
+                        // Fallback periodic resize for dynamic content
+                        var tries = 0;
+                        var iv = setInterval(function(){
+                            setHeight();
+                            tries++;
+                            if (tries > 20) clearInterval(iv);
+                        }, 300);
+                        window.addEventListener('resize', setHeight);
+                    })();
+                </script>
+            </div>
+                <div class="contact-info">
+                    <h2>Contact Us</h2>
+                    <p>If you have any questions about this Privacy Policy or our data practices, please contact us:</p>
+                    <ul>
+                        <li><strong>Email:</strong> hello@siraatapp.com</li>
+                        <li><strong>Support:</strong> hello+support@siraatapp.com</li>
+                    </ul>
+                    <p>We will respond to your inquiry within 30 days.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <img src="app-reference/Logo.png" alt="SIRAAT Logo" class="footer-logo-img">
+                    <span>SIRAAT</span>
+                </div>
+                <p class="footer-text">Your complete Islamic prayer companion</p>
+                <div class="footer-links">
+                    <a href="index.html">Home</a>
+                    <a href="index.html#features">Features</a>
+                    <a href="index.html#screenshots">Screenshots</a>
+                    <a href="index.html#download">Download</a>
+                    <a href="index.html#contact">Contact</a>
+                    <a href="privacy-policy.html">Privacy Policy</a>
+                    <a href="terms.html">Terms of Use</a>
+                </div>
+                <p class="footer-copyright">&copy; 2025 SIRAAT. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Terms of Use - SIRAAT</title>
+    <meta name="description" content="Terms of Use for SIRAAT - Your Islamic Prayer Companion.">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="icon" type="image/png" href="app-reference/Logo.png">
+    <style>
+        .legal-page { padding: 120px 0 80px; background: var(--white); min-height: 100vh; }
+        .legal-container { max-width: 800px; margin: 0 auto; padding: 0 20px; }
+        .legal-header { text-align: center; margin-bottom: 3rem; }
+        .legal-title { font-size: 2.5rem; font-weight: 700; color: var(--primary-green); margin-bottom: 1rem; }
+        .legal-subtitle { color: var(--text-light); font-size: 1.1rem; }
+        .legal-content { line-height: 1.8; color: var(--text-dark); }
+        .back-link { display: inline-flex; align-items: center; gap: 0.5rem; color: var(--primary-green); text-decoration: none; font-weight: 500; margin-bottom: 2rem; transition: color 0.3s ease; }
+        .back-link:hover { color: var(--dark-green); }
+        #terms-frame { width: 100%; border: none; min-height: 1200px; }
+        @media (max-width: 1024px) { #terms-frame { min-height: 900px; } }
+        @media (max-width: 768px) { #terms-frame { min-height: 700px; } }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <img src="app-reference/Logo.png" alt="SIRAAT Logo" class="logo-img">
+                <span>SIRAAT</span>
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="index.html#features" class="nav-link">Features</a>
+                <a href="index.html#screenshots" class="nav-link">Screenshots</a>
+                <a href="index.html#download" class="nav-link">Download</a>
+                <a href="index.html#contact" class="nav-link">Contact</a>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <section class="legal-page">
+        <div class="legal-container">
+            <a href="index.html" class="back-link">
+                <i class="fas fa-arrow-left"></i>
+                Back to Home
+            </a>
+
+            <div class="legal-header">
+                <h1 class="legal-title">Terms of Use</h1>
+                <p class="legal-subtitle">Please read these terms carefully before using SIRAAT</p>
+            </div>
+
+            <div class="legal-content">
+                <iframe id="terms-frame" src="app-reference/terms.html" title="Terms of Use"></iframe>
+                <script>
+                    (function resizeTerms() {
+                        var frame = document.getElementById('terms-frame');
+                        if (!frame) return;
+                        var setHeight = function() {
+                            try {
+                                var doc = frame.contentDocument || frame.contentWindow.document;
+                                if (doc && doc.body) {
+                                    frame.style.height = doc.body.scrollHeight + 'px';
+                                }
+                            } catch (e) {}
+                        };
+                        frame.addEventListener('load', setHeight);
+                        var tries = 0;
+                        var iv = setInterval(function(){
+                            setHeight();
+                            tries++;
+                            if (tries > 20) clearInterval(iv);
+                        }, 300);
+                        window.addEventListener('resize', setHeight);
+                    })();
+                </script>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <img src="app-reference/Logo.png" alt="SIRAAT Logo" class="footer-logo-img">
+                    <span>SIRAAT</span>
+                </div>
+                <p class="footer-text">Your complete Islamic prayer companion</p>
+                <div class="footer-links">
+                    <a href="index.html">Home</a>
+                    <a href="index.html#features">Features</a>
+                    <a href="index.html#screenshots">Screenshots</a>
+                    <a href="index.html#download">Download</a>
+                    <a href="index.html#contact">Contact</a>
+                    <a href="privacy-policy.html">Privacy Policy</a>
+                    <a href="terms.html">Terms of Use</a>
+                </div>
+                <p class="footer-copyright">&copy; 2025 SIRAAT. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
